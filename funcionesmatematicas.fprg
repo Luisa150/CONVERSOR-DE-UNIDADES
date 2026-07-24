@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="funcionesmatematicas"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 07:03:00 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDY6Mjk6NDcgcC7igK9tLjsxMTM0Nw=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDc6MDM6MDAgcC7igK9tLjsxOzExNDM3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, base, exp, par" type="Integer" array="False" size=""/>
+            <comment text="&quot;ingrese un numero&quot;"/>
+            <input variable="n"/>
+            <output expression="&quot;factorial:&quot;&amp;factorial(n)" newline="True"/>
+            <output expression="&quot;&#191;es primo?:&quot;&amp; esprimo(n)" newline="True"/>
+            <output expression="&quot;&#191;es par?:&quot;&amp;espar(n)" newline="True"/>
+            <comment text="&quot;ingrese la base&quot;"/>
+            <input variable="base"/>
+            <comment text="&quot;ingrese el exponente&quot;"/>
+            <input variable="exp"/>
+            <output expression="&quot;potencia:&quot;&amp;potencia(base,exp)" newline="True"/>
+        </body>
+    </function>
+    <function name="par" type="Boolean" variable="par">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="par" type="Integer" array="False" size=""/>
+            <if expression="n mod 2=0">
+                <then>
+                    <assign variable="par" expression="true"/>
+                </then>
+                <else>
+                    <assign variable="par" expression="false"/>
+                </else>
+            </if>
+        </body>
+    </function>
+    <function name="esprimo" type="Boolean" variable="primo">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, primo" type="Integer" array="False" size=""/>
+            <if expression="n&lt;2">
+                <then>
+                    <assign variable="primo" expression="false"/>
+                </then>
+                <else/>
+            </if>
+            <assign variable="primo" expression="true"/>
+            <for variable="i" start="2" end="-1" direction="inc" step="1">
+                <if expression="n mod i=0">
+                    <then>
+                        <assign variable="primo" expression="false"/>
+                    </then>
+                    <else/>
+                </if>
+            </for>
+        </body>
+    </function>
+    <function name="factorial" type="Integer" variable="resultado">
+        <parameters>
+            <parameter name="n" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, resultado" type="Integer" array="False" size=""/>
+            <assign variable="resultado" expression="1"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="resultado" expression="resultado *1"/>
+            </for>
+        </body>
+    </function>
+    <function name="potencia" type="Integer" variable="resultado">
+        <parameters>
+            <parameter name="base" type="Integer" array="False"/>
+            <parameter name="exp" type="Integer" array="False"/>
+        </parameters>
+        <body>
+            <declare name="i, resultado" type="Integer" array="False" size=""/>
+            <assign variable="resultado" expression="1"/>
+            <for variable="i" start="1" end="exp" direction="inc" step="1">
+                <assign variable="resultado" expression="resultado*base"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="simulacion"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 06:09:02 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDQ6NDY6MjQgcC7igK9tLjsxMTMzOA=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDY6MDk6MDIgcC7igK9tLjsxOzExNDQz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="intentos" type="Integer" array="False" size=""/>
+            <declare name="clave" type="String" array="False" size=""/>
+            <assign variable="intentos" expression="0"/>
+            <input variable="intentos"/>
+            <while expression="true">
+                <output expression="&quot;ingrese la contrase&#241;a&quot;" newline="True"/>
+                <input variable="clave"/>
+                <assign variable="intentos" expression="intentos+1"/>
+                <if expression="clave =&quot;admin123&quot;">
+                    <then/>
+                    <else>
+                        <output expression="&quot;contrase&#241;a incorrecta&quot;" newline="True"/>
+                    </else>
+                </if>
+            </while>
+            <output expression="&quot;intentos&quot;" newline="True"/>
+            <output expression="intentos" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

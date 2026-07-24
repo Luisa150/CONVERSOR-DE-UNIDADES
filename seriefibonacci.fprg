@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="seriefibonacci"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 11:40:55 a.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MTE6MzU6NDcgYS7igK9tLjsxMTMyNA=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MTE6NDA6NTUgYS7igK9tLjsxOzExNDI3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, a, b, c, i" type="Integer" array="False" size=""/>
+            <input variable="n"/>
+            <comment text="&quot;&#191;cuantos terminos desea generar?&quot;"/>
+            <assign variable="a" expression="0"/>
+            <assign variable="b" expression="1"/>
+            <for variable="i" start="0" end="n-1" direction="inc" step="1">
+                <output expression="a" newline="True"/>
+                <assign variable="c" expression="a+b"/>
+                <assign variable="a" expression="b"/>
+                <assign variable="b" expression="c"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

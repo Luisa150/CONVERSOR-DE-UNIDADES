@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="clasificador"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 07:09:15 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDY6NTM6NTkgcC7igK9tLjsxMTM0Ng=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDc6MDk6MTUgcC7igK9tLjsxOzExNDQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="lado1, lado2, lado3" type="Real" array="False" size=""/>
+            <read variable="lado1"/>
+            <write expression="&quot;ingrese el segundo lado&quot;"/>
+            <read variable="lado2"/>
+            <write expression="&quot;ingrese el tercer lado&quot;"/>
+            <read variable="lado3"/>
+            <if expression="lado1+lado2&gt;lado3 AND lado1+lado3&gt;lado2 AND lado2+lado3&gt;lado1">
+                <then>
+                    <if expression="lado1=lado2 AND lado2=lado3">
+                        <then>
+                            <write expression="&quot;el triangulo es equilatero&quot;"/>
+                        </then>
+                        <else>
+                            <if expression="lado1=lado2 OR lado1=lado3 OR lado2=lado3">
+                                <then>
+                                    <write expression="&quot;el triangulo es isosceles&quot;"/>
+                                </then>
+                                <else>
+                                    <write expression="&quot;el triangulo es escaleno&quot;"/>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <write expression="&quot;los lados ingresados no forman un triangulo valido&quot;"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

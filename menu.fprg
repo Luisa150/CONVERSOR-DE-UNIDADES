@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="menu"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 10:27:59 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MTA6MDI6MDYgYS7igK9tLjsxMTMxMw=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MTA6Mjc6NTkgcC7igK9tLjszOzExNDUz"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="opcion" type="Integer" array="False" size=""/>
+            <declare name="a, b, resultado" type="Real" array="False" size=""/>
+            <while expression="true">
+                <output expression="&quot;MENU&quot;" newline="True"/>
+                <output expression="&quot;1.SUMAR&quot;" newline="True"/>
+                <output expression="&quot;2.RESTAR&quot;" newline="True"/>
+                <output expression="&quot;3.MULTIPLICAR&quot;" newline="True"/>
+                <output expression="&quot;4.DIVIDIR&quot;" newline="True"/>
+                <output expression="&quot;5.POTENCIA&quot;" newline="True"/>
+                <output expression="&quot;6.SALIR&quot;" newline="True"/>
+                <output expression="&quot;SELECCIONE UNA OPCION&quot;" newline="True"/>
+                <input variable="opcion"/>
+                <if expression="opcion=6">
+                    <then>
+                        <write expression="&quot;programa finalizado&quot;"/>
+                        <output expression="&quot;fin&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <output expression="&quot;ingrese el primer numero&quot;" newline="True"/>
+                        <input variable="a"/>
+                        <output expression="&quot;ingrese el segundo numero&quot;" newline="True"/>
+                        <input variable="b"/>
+                        <if expression="opcion=1">
+                            <then>
+                                <assign variable="resultado" expression="a+b"/>
+                                <output expression="resultado" newline="True"/>
+                            </then>
+                            <else>
+                                <if expression="opcion=2">
+                                    <then>
+                                        <assign variable="resultado" expression="a-b"/>
+                                        <output expression="resultado" newline="True"/>
+                                    </then>
+                                    <else>
+                                        <if expression="opcion=3">
+                                            <then>
+                                                <assign variable="resultado" expression="a*b"/>
+                                                <output expression="resultado" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <if expression="opcion=4">
+                                                    <then>
+                                                        <assign variable="resultado" expression="a/b"/>
+                                                        <output expression="resultado" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <if expression="opcion=5">
+                                                            <then>
+                                                                <assign variable="resultado" expression="a^b"/>
+                                                                <output expression="resultado" newline="True"/>
+                                                            </then>
+                                                            <else/>
+                                                        </if>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+</flowgorithm>

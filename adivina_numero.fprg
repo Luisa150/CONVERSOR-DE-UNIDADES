@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="adivinanumero"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 11:25:56 a.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MTE6MDM6MDUgYS7igK9tLjsxMTMxMw=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MTE6MjU6NTYgYS7igK9tLjsxOzExNDMx"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="numero, adivina, intentos" type="Integer" array="False" size=""/>
+            <declare name="seguir" type="Boolean" array="False" size=""/>
+            <assign variable="numero" expression="random(100)"/>
+            <assign variable="intentos" expression="0"/>
+            <assign variable="seguir" expression="true"/>
+            <while expression="true">
+                <input variable="adivina"/>
+                <assign variable="intentos" expression="intentos+1"/>
+                <if expression="adivina &gt; numero">
+                    <then>
+                        <output expression="&quot;muy alto&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="adivina &lt; numero">
+                            <then>
+                                <output expression="&quot;muy bajo&quot;" newline="True"/>
+                            </then>
+                            <else>
+                                <output expression="&quot;&#161;correcto!&quot;" newline="True"/>
+                            </else>
+                        </if>
+                        <assign variable="seguir" expression="false"/>
+                    </else>
+                </if>
+            </while>
+            <output expression="&quot;intentos&quot;" newline="True"/>
+            <output expression="intentos" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="salariocalculadora"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 03:01:31 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDI6NDI6MzMgcC7igK9tLjsxMTMzMg=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDM6MDE6MzEgcC7igK9tLjsxOzExNDM0"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="horas, valorhora, salariobruto, horasextra, descuento, salarioneto" type="Integer" array="False" size=""/>
+            <input variable="horas"/>
+            <comment text="&quot;ingrese las horas trabajdas&quot;"/>
+            <assign variable="valorhora" expression="15000"/>
+            <if expression="horas &lt;= 40">
+                <then>
+                    <assign variable="salariobruto" expression="horas * valorhora"/>
+                </then>
+                <else>
+                    <assign variable="horasextra" expression="horas -40"/>
+                    <assign variable="salariobruto" expression="(40*valorhora)+(horasextra*valorhora)"/>
+                    <if expression="salariobruto&gt;1500000">
+                        <then>
+                            <assign variable="descuento" expression="salariobruto*0.04"/>
+                        </then>
+                        <else>
+                            <assign variable="descuento" expression="0"/>
+                        </else>
+                    </if>
+                    <assign variable="salarioneto" expression="salariobruto-descuento"/>
+                    <output expression="&quot;RESULTADOS&quot;" newline="True"/>
+                    <output expression="&quot;salariobruto&quot;+salariobruto" newline="True"/>
+                    <output expression="&quot;descuento&quot;+descuento" newline="True"/>
+                    <output expression="&quot;salarioneto&quot;+salarioneto" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

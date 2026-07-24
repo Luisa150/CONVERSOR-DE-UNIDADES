@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="promedionotas"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 04:31:11 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDM6NTc6NTAgcC7igK9tLjsxMTMzOQ=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDQ6MzE6MTEgcC7igK9tLjsxOzExNDM3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="nota, suma, prom, mayor, menor" type="Real" array="False" size=""/>
+            <declare name="i" type="Integer" array="False" size=""/>
+            <assign variable="suma" expression="0"/>
+            <for variable="i" start="1" end="5" direction="inc" step="1">
+                <input variable="nota"/>
+                <while expression="nota&lt; 0 OR nota&gt;100">
+                    <output expression="&quot;nota invalida&quot;" newline="True"/>
+                    <input variable="nota"/>
+                    <assign variable="suma" expression="suma+nota"/>
+                    <if expression="i=1">
+                        <then>
+                            <assign variable="mayor" expression="nota"/>
+                            <assign variable="menor" expression="nota"/>
+                        </then>
+                        <else>
+                            <if expression="nota&gt;mayor">
+                                <then>
+                                    <assign variable="mayor" expression="nota"/>
+                                </then>
+                                <else>
+                                    <if expression="nota&lt;menor">
+                                        <then>
+                                            <assign variable="menor" expression="nota"/>
+                                        </then>
+                                        <else/>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </while>
+            </for>
+            <assign variable="prom" expression="suma/5"/>
+            <if expression="prom&gt;=60">
+                <then>
+                    <output expression="&quot;aprobo&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;reprobo&quot;" newline="True"/>
+                </else>
+            </if>
+            <output expression="prom" newline="True"/>
+            <input variable="mayor"/>
+            <output expression="menor" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

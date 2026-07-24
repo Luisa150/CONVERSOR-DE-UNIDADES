@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="numerosperfectos"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 06:10:32 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDU6NTg6NTIgcC7igK9tLjsxMTM0NA=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDY6MTA6MzIgcC7igK9tLjsxOzExNDM5"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="num, divisor, suma" type="Integer" array="False" size=""/>
+            <for variable="num" start="1" end="500" direction="inc" step="1">
+                <assign variable="suma" expression="0"/>
+                <for variable="divisor" start="1" end="-1" direction="inc" step="1">
+                    <if expression="num mod divisor=0">
+                        <then>
+                            <assign variable="suma" expression="suma + divisor"/>
+                        </then>
+                        <else/>
+                    </if>
+                    <if expression="suma=num">
+                        <then>
+                            <output expression="num" newline="True"/>
+                        </then>
+                        <else/>
+                    </if>
+                </for>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

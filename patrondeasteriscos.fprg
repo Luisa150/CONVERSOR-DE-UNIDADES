@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="patrondeasteriscos"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 05:57:44 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDQ6Mzg6NDggcC7igK9tLjsxMTM0Ng=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDU6NTc6NDQgcC7igK9tLjsxOzExNDUy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n, i, j" type="Integer" array="False" size=""/>
+            <declare name="linea" type="String" array="False" size=""/>
+            <comment text="&quot;ingrese el numero de filas&quot;"/>
+            <input variable="n"/>
+            <for variable="i" start="1" end="n" direction="inc" step="1">
+                <assign variable="linea" expression="&quot;&quot;"/>
+                <for variable="j" start="1" end="i" direction="inc" step="1">
+                    <assign variable="linea" expression="linea + &quot;*&quot;"/>
+                </for>
+                <output expression="linea" newline="True"/>
+            </for>
+        </body>
+    </function>
+</flowgorithm>

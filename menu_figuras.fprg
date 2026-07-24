@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="menu"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-22 06:50:38 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDY6Mjg6NTMgcC7igK9tLjsxMTM0Mg=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjI7MDY6NTA6MzggcC7igK9tLjsxOzExNDQ4"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="opcion" type="Integer" array="False" size=""/>
+            <declare name="radio, base, altura, lado, area, perimetro" type="Real" array="False" size=""/>
+            <write expression="MENU"/>
+            <write expression="&quot;1.area de un circulo&quot;"/>
+            <write expression="&quot;2.Area de un rectangulo&quot;"/>
+            <write expression="&quot;3.areade un triangulo&quot;"/>
+            <write expression="&quot;4.perimetro de un cuadrado&quot;"/>
+            <write expression="&quot;5.salir&quot;"/>
+            <write expression="&quot;seleecione una opcion&quot;"/>
+            <read variable="opcion"/>
+            <if expression="opcion =1">
+                <then>
+                    <write expression="&quot;ingrese radio&quot;"/>
+                    <read variable="radio"/>
+                    <assign variable="area" expression="3.1416 *radio*radio"/>
+                    <write expression="&quot;el area de un circulo es&quot;"/>
+                    <write expression="&quot;area&quot;"/>
+                </then>
+                <else>
+                    <if expression="opcion=2">
+                        <then>
+                            <write expression="&quot;ingrese la base&quot;"/>
+                            <read variable="base"/>
+                            <write expression="&quot;ingrese la altura&quot;"/>
+                            <read variable="altura"/>
+                            <assign variable="area" expression="base*altura"/>
+                            <write expression="&quot;el area del rectangulo es &quot;"/>
+                            <write expression="area"/>
+                        </then>
+                        <else>
+                            <if expression="opcion=3">
+                                <then>
+                                    <read variable="base"/>
+                                    <read variable="altura"/>
+                                    <assign variable="area" expression="(base*altura)/2"/>
+                                    <write expression="&quot;el area del triangulo es &quot;"/>
+                                    <write expression="&quot;area&quot;"/>
+                                </then>
+                                <else>
+                                    <if expression="opcion=4">
+                                        <then>
+                                            <read variable="lado"/>
+                                            <assign variable="perimetro" expression="lado*4"/>
+                                            <write expression="&quot;el perimetro del cuadrado es&quot;"/>
+                                            <write expression="&quot;perimetro&quot;"/>
+                                        </then>
+                                        <else>
+                                            <if expression="opcion=5">
+                                                <then>
+                                                    <write expression="&quot;programa finalizado&quot;"/>
+                                                </then>
+                                                <else>
+                                                    <write expression="&quot;opcion valida&quot;"/>
+                                                </else>
+                                            </if>
+                                        </else>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="cajero"/>
+        <attribute name="authors" value="danya"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-07-23 03:22:45 p.&#8239;m."/>
+        <attribute name="created" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MTA6NDQ6NTIgYS7igK9tLjsxMTMyMA=="/>
+        <attribute name="edited" value="ZGFueWE7UklTRUxMVkFMRU5USU5BOzIwMjYtMDctMjM7MDM6MjI6NDUgcC7igK9tLjszOzExNDQ1"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="saldo, dinero" type="Real" array="False" size=""/>
+            <declare name="opcion" type="Integer" array="False" size=""/>
+            <assign variable="saldo" expression="2000000"/>
+            <assign variable="opcion" expression="0"/>
+            <while expression="opcion&lt;&gt;4">
+                <output expression="&quot;MENU&quot;" newline="True"/>
+                <output expression="&quot;1.consultar saldo&quot;" newline="True"/>
+                <output expression="&quot;2.consignar&quot;" newline="True"/>
+                <output expression="&quot;3.retirar&quot;" newline="True"/>
+                <output expression="&quot;4.salir&quot;" newline="True"/>
+                <input variable="opcion"/>
+                <if expression="opcion=1">
+                    <then>
+                        <output expression="&quot;saldo actual:2000000&quot;" newline="True"/>
+                    </then>
+                    <else>
+                        <if expression="opcion=2">
+                            <then>
+                                <output expression="&quot;ingrese el dinero a consignar&quot;" newline="True"/>
+                                <input variable="dinero"/>
+                                <assign variable="saldo" expression="saldo+dinero"/>
+                                <output expression="&quot;nuevo saldo&quot;" newline="True"/>
+                                <input variable="dinero"/>
+                            </then>
+                            <else>
+                                <if expression="opcion=3">
+                                    <then>
+                                        <output expression="&quot;ingrese el dinero a retirar&quot;" newline="True"/>
+                                        <input variable="dinero"/>
+                                        <if expression="dinero&lt;=saldo">
+                                            <then>
+                                                <assign variable="saldo" expression="(saldo-dinero)"/>
+                                                <output expression="&quot;retiro exitoso&quot;" newline="True"/>
+                                                <output expression="&quot;el saldo actualizado&quot;" newline="True"/>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;saldo insuficiente&quot;" newline="True"/>
+                                                <input variable="opcion"/>
+                                                <if expression="opcion=4">
+                                                    <then>
+                                                        <output expression="&quot;gracias por usar el cajero&quot;" newline="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <output expression="&quot;opcion invalida&quot;" newline="True"/>
+                                                    </else>
+                                                </if>
+                                            </else>
+                                        </if>
+                                    </then>
+                                    <else/>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
